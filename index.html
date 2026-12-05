@@ -30,8 +30,8 @@
       --radius: 18px;
       --radius2: 26px;
       --max: 1180px;
-      --h1: clamp(2.2rem, 4.1vw, 4.2rem);
-      --h2: clamp(1.6rem, 2.5vw, 2.4rem);
+      --h1: clamp(2.1rem, 4.1vw, 4.2rem);
+      --h2: clamp(1.55rem, 2.5vw, 2.4rem);
       --h3: clamp(1.1rem, 1.4vw, 1.3rem);
       --p: clamp(1.0rem, 1.05vw, 1.08rem);
       --small: .95rem;
@@ -39,13 +39,14 @@
 
     *{box-sizing:border-box}
 
-    html, body {
-      height: 100%;
+    html {
       scroll-behavior: smooth;
+      scroll-padding-top: 84px;
     }
 
     body{
       margin:0;
+      min-height:100%;
       font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       color: var(--text);
       background: radial-gradient(1200px 700px at 10% -10%, rgba(125,211,255,.18), transparent 60%),
@@ -56,18 +57,18 @@
     }
 
     a{color:inherit; text-decoration:none}
-    .container{max-width:var(--max); margin-inline:auto; padding: clamp(18px, 3vw, 34px);}
+    .container{max-width:var(--max); margin-inline:auto; padding: clamp(16px, 3vw, 34px);}
     .grid{display:grid; gap: clamp(14px, 2vw, 22px);}
 
     header{
       position:sticky; top:0; z-index:50;
-      background: linear-gradient(180deg, rgba(11,15,20,.88) 0%, rgba(11,15,20,.68) 100%);
+      background: linear-gradient(180deg, rgba(11,15,20,.92) 0%, rgba(11,15,20,.78) 100%);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--stroke);
     }
     .nav{
       display:flex; align-items:center; justify-content:space-between;
-      gap: 14px;
+      gap: 12px;
     }
     .brandmark{
       display:flex; align-items:baseline; gap:10px;
@@ -85,16 +86,18 @@
       font-family: Fraunces, serif;
       font-weight: 650;
       font-size: 1.08rem;
+      white-space: nowrap;
     }
     .brandmark span{
       color: var(--muted);
       font-size: .9rem;
       font-weight: 500;
+      white-space: nowrap;
     }
 
     nav ul{
       list-style:none; padding:0; margin:0;
-      display:flex; gap: clamp(8px, 1.4vw, 16px);
+      display:flex; gap: clamp(6px, 1.2vw, 14px);
       align-items:center;
       flex-wrap:wrap;
       justify-content:flex-end;
@@ -105,6 +108,7 @@
       font-weight: 600;
       padding: 8px 10px;
       border-radius: 12px;
+      white-space: nowrap;
       transition: transform .15s ease, background .15s ease, color .15s ease;
     }
     nav a:hover{
@@ -114,7 +118,7 @@
     }
 
     .nav-right{
-      display:flex; align-items:center; gap:10px;
+      display:flex; align-items:center; gap:10px; flex-shrink:0;
     }
     .nav-cta{
       display:flex; gap:10px; align-items:center;
@@ -124,6 +128,7 @@
     .gtranslate_wrapper {
       display: inline-flex;
       align-items: center;
+      flex-shrink: 0;
     }
     .gtranslate_wrapper select.gt_selector {
       appearance: none;
@@ -144,7 +149,7 @@
       line-height: 1.2;
       cursor: pointer;
       transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-      max-width: 148px;
+      max-width: 146px;
     }
     .gtranslate_wrapper select.gt_selector:hover,
     .gtranslate_wrapper select.gt_selector:focus {
@@ -164,6 +169,7 @@
       color: var(--text);
       padding: 10px 14px;
       border-radius: 14px;
+      font-family: inherit;
       font-weight: 700;
       letter-spacing: .01em;
       display:inline-flex;
@@ -207,11 +213,12 @@
       width: 8px; height: 8px; border-radius: 99px;
       background: var(--brand);
       box-shadow: 0 0 0 4px rgba(199,255,107,.12);
+      flex-shrink: 0;
     }
 
     .hero{
       padding-top: clamp(18px, 3.2vw, 36px);
-      padding-bottom: clamp(34px, 5vw, 70px);
+      padding-bottom: clamp(32px, 5vw, 64px);
     }
     .hero-grid{
       grid-template-columns: 1.1fr .9fr;
@@ -221,7 +228,7 @@
       font-family: Fraunces, serif;
       font-weight: 650;
       font-size: var(--h1);
-      line-height: 1.02;
+      line-height: 1.04;
       margin: 14px 0 14px;
       letter-spacing: -0.02em;
     }
@@ -242,7 +249,7 @@
     }
 
     .trustline{
-      display:flex; gap: 14px; flex-wrap:wrap; align-items:center;
+      display:flex; gap: 12px; flex-wrap:wrap; align-items:center;
       margin-top: 22px;
       color: var(--faint);
       font-size: .95rem;
@@ -274,7 +281,7 @@
       gap: 14px;
     }
     .map-top{
-      display:flex; align-items:flex-start; justify-content:space-between; gap: 12px;
+      display:flex; align-items:flex-start; justify-content:space-between; gap: 12px; flex-wrap:wrap;
     }
     .map-title{
       display:flex; flex-direction:column; gap: 6px;
@@ -321,10 +328,13 @@
     .node b{display:block; font-weight: 850; color: rgba(255,255,255,.90)}
     .node span{display:block; color: var(--muted); font-size: .92rem; margin-top: 3px}
 
-    section{padding: clamp(30px, 5vw, 70px) 0; min-height: 50vh;}
+    section[id]{
+      padding: clamp(28px, 4.5vw, 60px) 0;
+      scroll-margin-top: 84px;
+    }
     .section-head{
       display:flex; justify-content:space-between; align-items:flex-end; gap: 18px;
-      margin-bottom: clamp(16px, 3vw, 22px);
+      margin-bottom: clamp(14px, 2.5vw, 20px);
     }
     .section-head h2{
       font-family: Fraunces, serif;
@@ -333,16 +343,15 @@
       letter-spacing:-.01em;
       line-height:1.08;
     }
-    .section-head p{margin:0; color: var(--muted); max-width: 70ch; line-height:1.6; padding-top: 10px;}
 
     .feature-list{
       display:grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 14px;
-      margin-top: 24px;
+      margin-top: 22px;
     }
     .feature{
-      padding: 24px;
+      padding: 22px;
       border-radius: 18px;
       border: 1px solid rgba(255,255,255,.10);
       background: rgba(255,255,255,.03);
@@ -356,14 +365,14 @@
     .feature p{margin:0; color: var(--muted); line-height:1.6; font-size: .96rem}
 
     .timeline{
-      margin-top: 30px;
+      margin-top: 26px;
       border-top: 1px solid var(--stroke);
     }
     .step{
       display:grid;
       grid-template-columns: 160px 1fr;
       gap: 18px;
-      padding: 24px 0;
+      padding: 22px 0;
       border-bottom: 1px solid var(--stroke);
     }
     .step .k{
@@ -381,9 +390,9 @@
     .step p{margin:0; color: var(--muted); line-height:1.65; font-size: .98rem}
 
     .pricing{
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       align-items:stretch;
-      margin-top: 30px;
+      margin-top: 26px;
     }
     .price{
       display:flex; flex-direction:column; gap: 12px;
@@ -402,7 +411,7 @@
       line-height:1.6;
     }
     .price ul{
-      margin: 15px 0;
+      margin: 14px 0;
       padding-left: 18px;
       color: var(--muted);
       line-height:1.8;
@@ -417,10 +426,13 @@
     .req-list li {
       position: relative;
       padding-left: 30px;
-      margin-bottom: 15px;
+      margin-bottom: 14px;
       color: var(--muted);
       line-height: 1.7;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
+    }
+    .req-list li:last-child {
+      margin-bottom: 0;
     }
     .req-list li::before {
       content: "✓";
@@ -429,17 +441,14 @@
       top: 0;
       color: var(--brand);
       font-weight: bold;
-      font-size: 1.2rem;
+      font-size: 1.15rem;
     }
 
-    .reveal{opacity:0; transform: translateY(10px); filter: blur(2px)}
-    .reveal.in{
-      opacity:1; transform:none; filter:none;
-      transition: opacity .7s ease, transform .7s ease, filter .7s ease;
-    }
-    @media (prefers-reduced-motion: reduce){
-      .reveal{opacity:1; transform:none; filter:none}
-      *{scroll-behavior:auto !important}
+    .form-status {
+      margin: 4px 0 0;
+      font-size: .95rem;
+      color: var(--brand);
+      min-height: 1.3em;
     }
 
     @media (max-width: 960px){
@@ -451,7 +460,7 @@
       .nav-cta {display:none}
       .hero-actions { flex-direction: column; align-items: stretch; }
       .hero-actions .btn { width: 100%; }
-      .nav{gap:10px}
+      .nav{gap:8px}
     }
   </style>
 </head>
@@ -489,7 +498,7 @@
     <section class="hero">
       <div class="container">
         <div class="grid hero-grid">
-          <div class="reveal">
+          <div>
             <span class="pill">
               <span class="dot" aria-hidden="true"></span>
               <span>Automate your content. Save time. Publish smarter.</span>
@@ -519,7 +528,7 @@
             </div>
           </div>
 
-          <aside class="panel reveal" aria-label="Automation visualization">
+          <aside class="panel" aria-label="Automation visualization">
             <div class="panel-inner map">
               <div class="map-top">
                 <div class="map-title">
@@ -583,11 +592,11 @@
     </section>
 
     <section id="services">
-      <div class="container reveal">
+      <div class="container">
         <div class="section-head">
           <h2>Our Services</h2>
         </div>
-        <p>We offer comprehensive solutions to automate your content, so you can focus on growing your business.</p>
+        <p style="margin:0; color: var(--muted); line-height:1.6;">We offer comprehensive solutions to automate your content, so you can focus on growing your business.</p>
 
         <div class="feature-list">
           <div class="feature">
@@ -607,11 +616,11 @@
     </section>
 
     <section id="how" style="background: rgba(255,255,255,0.02);">
-      <div class="container reveal">
+      <div class="container">
         <div class="section-head">
           <h2>How the process works</h2>
         </div>
-        <p>Easy, fast, and no technical skills required.</p>
+        <p style="margin:0; color: var(--muted); line-height:1.6;">Easy, fast, and no technical skills required.</p>
 
         <div class="timeline">
           <div class="step">
@@ -637,26 +646,26 @@
           </div>
         </div>
 
-        <div style="margin-top: 50px; text-align: center; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 40px;">
-          <h3 style="margin-bottom: 20px; font-size: 1.3rem; color: var(--text);">Example Automation Workflow</h3>
+        <div style="margin-top: 40px; text-align: center; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 32px;">
+          <h3 style="margin: 0 0 18px; font-size: 1.3rem; color: var(--text);">Example Automation Workflow</h3>
           <img
             src="example-ai-automation.jpg"
             onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/example-ai-automation.jpg';}"
             alt="Example AI Automation Workflow"
-            style="width: 100%; max-width: 900px; height: auto; border-radius: 16px; border: 1px solid var(--stroke); box-shadow: var(--shadow); background: white;"
+            style="width: 100%; max-width: 900px; height: auto; border-radius: 16px; border: 1px solid var(--stroke); box-shadow: var(--shadow); background: rgba(255,255,255,0.04);"
           >
         </div>
       </div>
     </section>
 
     <section id="requirements" style="border-top: 1px solid var(--stroke);">
-      <div class="container reveal">
+      <div class="container">
         <div class="section-head">
           <h2>Requirements</h2>
         </div>
-        <p style="margin-bottom: 25px;">Before we can begin automating your content, please ensure the following requirements are met:</p>
+        <p style="margin: 0 0 22px; color: var(--muted); line-height:1.6;">Before we can begin automating your content, please ensure the following requirements are met:</p>
 
-        <div class="panel" style="padding: 30px;">
+        <div class="panel" style="padding: 26px;">
           <ul class="req-list">
             <li>You must have a registered account on the platform(s) where you want to post.</li>
             <li>You must have an <a href="https://platform.openai.com/" target="_blank" rel="noopener noreferrer" class="notranslate" style="color: var(--brand); text-decoration: underline;">OpenAI API</a> account with a minimum balance of $5.</li>
@@ -669,11 +678,11 @@
     </section>
 
     <section id="pricing" style="background: rgba(255,255,255,0.02);">
-      <div class="container reveal">
+      <div class="container">
         <div class="section-head">
           <h2>Pricing Plans</h2>
         </div>
-        <p>Choose a plan that fits your business needs.</p>
+        <p style="margin:0; color: var(--muted); line-height:1.6;">Choose a plan that fits your business needs.</p>
 
         <div class="grid pricing">
           <div class="panel">
@@ -687,13 +696,13 @@
                 <li>WordPress integration</li>
                 <li>Basic AI copywriting</li>
               </ul>
-              <a class="btn" href="#contact" style="margin-top: 15px;">Choose Plan</a>
+              <a class="btn" href="#contact" style="margin-top: 12px;">Choose Plan</a>
             </div>
           </div>
 
           <div class="panel" style="border-color: rgba(199,255,107,.45);">
             <div class="panel-inner price">
-              <span class="pill" style="align-self: flex-start; margin-bottom: 10px; background: rgba(199,255,107,.14); color: var(--brand); border-color: transparent;">Most Popular</span>
+              <span class="pill" style="align-self: flex-start; margin-bottom: 6px; background: rgba(199,255,107,.14); color: var(--brand); border-color: transparent;">Most Popular</span>
               <h3>Pro Plan</h3>
               <p class="big">&euro;199<span style="font-size: 1rem; color: var(--muted)"> / mo</span></p>
               <p class="sub">For growing brands that need maximum coverage.</p>
@@ -703,7 +712,7 @@
                 <li>Expert-level SEO optimization</li>
                 <li>24/7 priority support</li>
               </ul>
-              <a class="btn primary" href="#contact" style="margin-top: 15px;">Choose Plan</a>
+              <a class="btn primary" href="#contact" style="margin-top: 12px;">Choose Plan</a>
             </div>
           </div>
 
@@ -718,7 +727,7 @@
                 <li>Maintenance if needed (from &euro;50/mo)</li>
                 <li>Full handover</li>
               </ul>
-              <a class="btn" href="#contact" style="margin-top: 15px;">Get a Quote</a>
+              <a class="btn" href="#contact" style="margin-top: 12px;">Get a Quote</a>
             </div>
           </div>
         </div>
@@ -726,12 +735,12 @@
     </section>
 
     <section id="faq">
-      <div class="container reveal">
+      <div class="container">
         <div class="section-head">
           <h2>Frequently Asked Questions</h2>
         </div>
 
-        <div style="margin-top: 30px;">
+        <div style="margin-top: 24px;">
           <div style="border-top: 1px solid var(--stroke); padding: 20px 0;">
             <h3 style="margin:0 0 10px; font-size: 1.1rem;">Do I need technical skills?</h3>
             <p style="margin:0; color: var(--muted); line-height:1.6;">No, the system is designed to be as user-friendly as possible. All you have to do is upload your files to a specific folder.</p>
@@ -745,34 +754,35 @@
     </section>
 
     <section id="contact" style="background: rgba(255,255,255,0.02);">
-      <div class="container reveal">
+      <div class="container">
         <div class="section-head">
           <h2>Get in Touch</h2>
         </div>
-        <p>Have questions or want a custom quote? Send us a message using the form below or email us directly at <a href="mailto:office.lltd@gmail.com" class="notranslate" style="color: var(--brand); text-decoration: underline;">office.lltd@gmail.com</a>.</p>
+        <p style="margin:0; color: var(--muted); line-height:1.6;">Have questions or want a custom quote? Send us a message using the form below or email us directly at <a href="mailto:office.lltd@gmail.com" class="notranslate" style="color: var(--brand); text-decoration: underline;">office.lltd@gmail.com</a>.</p>
 
-        <form id="autoseo-contact-form" style="max-width: 600px; margin-top: 30px;">
-          <div style="display: flex; flex-direction: column; gap: 15px;">
-            <input id="c-name" type="text" placeholder="Your Name" required style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
-            <input id="c-email" type="email" placeholder="Your Email" required style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
-            <textarea id="c-msg" placeholder="How can we help you?" rows="5" required style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; resize: vertical; font-family: inherit;"></textarea>
-            <button type="submit" class="btn primary" style="padding: 15px; font-size: 1.05rem; width: 100%;">Send Message</button>
+        <form id="autoseo-contact-form" style="max-width: 600px; margin-top: 24px;">
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <input id="c-name" type="text" placeholder="Your Name" required style="padding: 14px 16px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
+            <input id="c-email" type="email" placeholder="Your Email" required style="padding: 14px 16px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
+            <textarea id="c-msg" placeholder="How can we help you?" rows="5" required style="padding: 14px 16px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; resize: vertical; font-family: inherit;"></textarea>
+            <button type="submit" class="btn primary" style="padding: 14px; font-size: 1.05rem; width: 100%;">Send Message</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
           </div>
         </form>
       </div>
     </section>
   </main>
 
-  <footer style="border-top: 1px solid var(--stroke); padding: 40px 0; text-align: center; color: var(--muted);">
+  <footer style="border-top: 1px solid var(--stroke); padding: 36px 0; text-align: center; color: var(--muted);">
     <div class="container">
-      <p style="margin: 0 0 10px;">&copy; 2026 AI Automation · <a href="/" class="notranslate" style="color: var(--brand); text-decoration: underline;">VibeVault</a>. All rights reserved.</p>
+      <p style="margin: 0;">&copy; 2026 AI Automation · <a href="/" class="notranslate" style="color: var(--brand); text-decoration: underline;">VibeVault</a>. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
     function bootAutoSEO() {
-      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
       const form = document.getElementById("autoseo-contact-form");
+      const statusEl = document.getElementById("form-status");
       if (form) {
         form.addEventListener("submit", (e) => {
           e.preventDefault();
@@ -782,6 +792,9 @@
           const subject = encodeURIComponent(`AutoSEO Inquiry from ${name}`);
           const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
           window.location.href = `mailto:office.lltd@gmail.com?subject=${subject}&body=${body}`;
+          if (statusEl) {
+            statusEl.textContent = "Opened your email client—if nothing opened, email office.lltd@gmail.com directly.";
+          }
         });
       }
     }
