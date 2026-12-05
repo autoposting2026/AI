@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="description" content="AI automation for social media and WordPress: posts, videos, and blogs with minimal effort from you. SEO, visibility, and more sales." />
   <title>AI Automation for Social Media and WordPress — Posts, Videos, Blog</title>
+  <link rel="canonical" href="https://vibevaultco.com/autoseo/" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,9 +19,9 @@
       --text: rgba(255,255,255,.92);
       --muted: rgba(255,255,255,.70);
       --faint: rgba(255,255,255,.52);
-      --brand: #c7ff6b; 
-      --brand2: #7dd3ff; 
-      --accent: #ff6bd6; 
+      --brand: #c7ff6b;
+      --brand2: #7dd3ff;
+      --accent: #ff6bd6;
       --warn: #ffd36b;
       --stroke: rgba(255,255,255,.12);
       --stroke2: rgba(199,255,107,.22);
@@ -37,7 +38,7 @@
     }
 
     *{box-sizing:border-box}
-    
+
     html, body {
       height: 100%;
       scroll-behavior: smooth;
@@ -60,7 +61,7 @@
 
     header{
       position:sticky; top:0; z-index:50;
-      background: linear-gradient(180deg, rgba(11,15,20,.86) 0%, rgba(11,15,20,.60) 100%);
+      background: linear-gradient(180deg, rgba(11,15,20,.88) 0%, rgba(11,15,20,.68) 100%);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--stroke);
     }
@@ -71,13 +72,14 @@
     .brandmark{
       display:flex; align-items:baseline; gap:10px;
       letter-spacing: .02em;
-      min-width: 220px;
+      min-width: 210px;
     }
     .logo{
       width: 14px; height: 14px; border-radius: 4px;
       background: linear-gradient(135deg, var(--brand) 0%, var(--brand2) 60%, var(--accent) 100%);
       box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 12px 26px rgba(0,0,0,.35);
       transform: translateY(-1px);
+      flex-shrink: 0;
     }
     .brandmark strong{
       font-family: Fraunces, serif;
@@ -86,22 +88,22 @@
     }
     .brandmark span{
       color: var(--muted);
-      font-size: .92rem;
+      font-size: .9rem;
       font-weight: 500;
     }
 
     nav ul{
       list-style:none; padding:0; margin:0;
-      display:flex; gap: clamp(10px, 1.7vw, 18px);
+      display:flex; gap: clamp(8px, 1.4vw, 16px);
       align-items:center;
       flex-wrap:wrap;
       justify-content:flex-end;
     }
     nav a{
       color: var(--muted);
-      font-size: .95rem;
+      font-size: .92rem;
       font-weight: 600;
-      padding: 10px 10px;
+      padding: 8px 10px;
       border-radius: 12px;
       transition: transform .15s ease, background .15s ease, color .15s ease;
     }
@@ -111,8 +113,49 @@
       transform: translateY(-1px);
     }
 
+    .nav-right{
+      display:flex; align-items:center; gap:10px;
+    }
     .nav-cta{
       display:flex; gap:10px; align-items:center;
+    }
+
+    /* Integrated dark-glass GTranslate pill inside the top navbar */
+    .gtranslate_wrapper {
+      display: inline-flex;
+      align-items: center;
+    }
+    .gtranslate_wrapper select.gt_selector {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      background-color: rgba(255, 255, 255, 0.06);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c7ff6b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.72rem center;
+      background-size: 12px;
+      color: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 0.44rem 2.05rem 0.44rem 0.88rem;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+      max-width: 148px;
+    }
+    .gtranslate_wrapper select.gt_selector:hover,
+    .gtranslate_wrapper select.gt_selector:focus {
+      outline: none;
+      border-color: rgba(199, 255, 107, 0.55);
+      box-shadow: 0 0 0 3px rgba(199, 255, 107, 0.14);
+      background-color: rgba(255, 255, 255, 0.10);
+    }
+    .gtranslate_wrapper select.gt_selector option {
+      background-color: #0b0f14;
+      color: #f8fafc;
     }
 
     .btn{
@@ -363,10 +406,9 @@
       padding-left: 18px;
       color: var(--muted);
       line-height:1.8;
-      flex-grow: 1; /* Pushes the button to the bottom */
+      flex-grow: 1;
     }
 
-    /* Requirements List Styling */
     .req-list {
       list-style-type: none;
       padding: 0;
@@ -400,14 +442,14 @@
       *{scroll-behavior:auto !important}
     }
 
-    /* Mobile specific CSS fixes */
     @media (max-width: 960px){
       .hero-grid{grid-template-columns: 1fr}
       .step{grid-template-columns: 1fr; gap: 8px}
       .brandmark{min-width:auto}
+      .brandmark span{display:none}
       nav ul{display:none}
-      .nav-cta {display:none} /* Hides extra buttons in top right to prevent clipping */
-      .hero-actions { flex-direction: column; align-items: stretch; } /* Stacks hero buttons */
+      .nav-cta {display:none}
+      .hero-actions { flex-direction: column; align-items: stretch; }
       .hero-actions .btn { width: 100%; }
       .nav{gap:10px}
     }
@@ -419,22 +461,26 @@
       <a class="brandmark" href="#top" aria-label="Home">
         <span class="logo" aria-hidden="true"></span>
         <strong>AI Automation</strong>
-        <span data-i18n="brand.tag">for WordPress & Social</span>
+        <span>for WordPress &amp; Social</span>
       </a>
 
       <nav aria-label="Main Navigation">
         <ul>
-          <li><a href="#services" data-i18n="nav.services">Services</a></li>
-          <li><a href="#how" data-i18n="nav.how">How it works</a></li>
-          <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
-          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="/">← <span class="notranslate">VibeVault</span></a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
-      <div class="nav-cta">
-        <a class="btn" href="#pricing" data-i18n="nav.cta.secondary">View Pricing</a>
-        <a class="btn primary" href="#contact" data-i18n="nav.cta.primary">Book a Call</a>
+      <div class="nav-right">
+        <div class="gtranslate_wrapper" aria-label="Language switcher"></div>
+        <div class="nav-cta">
+          <a class="btn" href="#pricing">View Pricing</a>
+          <a class="btn primary" href="#contact">Book a Call</a>
+        </div>
       </div>
     </div>
   </header>
@@ -446,30 +492,30 @@
           <div class="reveal">
             <span class="pill">
               <span class="dot" aria-hidden="true"></span>
-              <span data-i18n="hero.pill">Automate your content. Save time. Publish smarter.</span>
+              <span>Automate your content. Save time. Publish smarter.</span>
             </span>
 
-            <h1 data-i18n="hero.h1">
+            <h1>
               AI automation for posts, videos, and blogs — with minimal effort from you.
             </h1>
 
-            <p class="lead" data-i18n="hero.lead">
+            <p class="lead">
               Suitable for small and medium websites that want constant activity on social media and SEO-optimized content in WordPress — for more visibility and sales.
               <br><br>
               <em style="color: rgba(255,255,255,0.85);">I automated all of my own social media posting this way and decided to share my knowledge to help small businesses grow.</em>
             </p>
 
             <div class="hero-actions">
-              <a class="btn primary" href="#contact" data-i18n="hero.cta1">Get an automation plan</a>
-              <a class="btn" href="#how" data-i18n="hero.cta2">See an example process</a>
+              <a class="btn primary" href="#contact">Get an automation plan</a>
+              <a class="btn" href="#how">See an example process</a>
             </div>
 
             <div class="trustline" aria-label="Brief information">
-              <span><b data-i18n="hero.trust.a">WordPress.org</b> <span data-i18n="hero.trust.a2">focus</span></span>
+              <span><b class="notranslate">WordPress.org</b> <span>focus</span></span>
               <span>•</span>
-              <span><b data-i18n="hero.trust.b">TikTok / IG / FB / X</b> <span data-i18n="hero.trust.b2">and more</span></span>
+              <span><b class="notranslate">TikTok / IG / FB / X</b> <span>and more</span></span>
               <span>•</span>
-              <span><b data-i18n="hero.trust.c">Drafts or Direct</b> <span data-i18n="hero.trust.c2">publishing</span></span>
+              <span><b>Drafts or Direct</b> <span>publishing</span></span>
             </div>
           </div>
 
@@ -477,12 +523,12 @@
             <div class="panel-inner map">
               <div class="map-top">
                 <div class="map-title">
-                  <h3 data-i18n="hero.panel.title">One folder. Many channels.</h3>
-                  <p data-i18n="hero.panel.desc">Upload a file once — the system publishes everywhere on schedule, with SEO text and hashtags.</p>
+                  <h3>One folder. Many channels.</h3>
+                  <p>Upload a file once — the system publishes everywhere on schedule, with SEO text and hashtags.</p>
                 </div>
                 <span class="pill" title="Integrations">
                   <span class="dot" aria-hidden="true"></span>
-                  <span data-i18n="hero.panel.pill">Dropbox → Social</span>
+                  <span><span class="notranslate">Dropbox</span> → Social</span>
                 </span>
               </div>
 
@@ -496,8 +542,8 @@
                     </svg>
                   </div>
                   <div>
-                    <b data-i18n="hero.panel.n1.t">Upload</b>
-                    <span data-i18n="hero.panel.n1.d">Video + photo in Dropbox</span>
+                    <b>Upload</b>
+                    <span>Video + photo in <span class="notranslate">Dropbox</span></span>
                   </div>
                 </div>
 
@@ -510,8 +556,8 @@
                     </svg>
                   </div>
                   <div>
-                    <b data-i18n="hero.panel.n2.t">Scheduling</b>
-                    <span data-i18n="hero.panel.n2.d">Optimal time for the region</span>
+                    <b>Scheduling</b>
+                    <span>Optimal time for the region</span>
                   </div>
                 </div>
 
@@ -525,8 +571,8 @@
                     </svg>
                   </div>
                   <div>
-                    <b data-i18n="hero.panel.n3.t">Copywriting</b>
-                    <span data-i18n="hero.panel.n3.d">SEO text and hashtags</span>
+                    <b>Copywriting</b>
+                    <span>SEO text and hashtags</span>
                   </div>
                 </div>
               </div>
@@ -542,7 +588,7 @@
           <h2>Our Services</h2>
         </div>
         <p>We offer comprehensive solutions to automate your content, so you can focus on growing your business.</p>
-        
+
         <div class="feature-list">
           <div class="feature">
             <h3>AI Text Generation</h3>
@@ -553,7 +599,7 @@
             <p>We connect your profiles and publish according to a pre-set schedule during peak activity hours.</p>
           </div>
           <div class="feature">
-            <h3>Video & Images</h3>
+            <h3>Video &amp; Images</h3>
             <p>The system automatically processes your files from Dropbox and formats them for TikTok, Reels, and Shorts.</p>
           </div>
         </div>
@@ -585,7 +631,7 @@
           <div class="step">
             <span class="k">Step 3</span>
             <div>
-              <h3>Publishing & Analytics</h3>
+              <h3>Publishing &amp; Analytics</h3>
               <p>Your content is distributed across all your channels, and you receive a performance report.</p>
             </div>
           </div>
@@ -593,9 +639,13 @@
 
         <div style="margin-top: 50px; text-align: center; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 40px;">
           <h3 style="margin-bottom: 20px; font-size: 1.3rem; color: var(--text);">Example Automation Workflow</h3>
-          <img src="example-ai-automation.jpg" alt="Example AI Automation Workflow" style="width: 100%; max-width: 900px; height: auto; border-radius: 16px; border: 1px solid var(--stroke); box-shadow: var(--shadow); background: white;">
+          <img
+            src="example-ai-automation.jpg"
+            onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/example-ai-automation.jpg';}"
+            alt="Example AI Automation Workflow"
+            style="width: 100%; max-width: 900px; height: auto; border-radius: 16px; border: 1px solid var(--stroke); box-shadow: var(--shadow); background: white;"
+          >
         </div>
-
       </div>
     </section>
 
@@ -605,11 +655,11 @@
           <h2>Requirements</h2>
         </div>
         <p style="margin-bottom: 25px;">Before we can begin automating your content, please ensure the following requirements are met:</p>
-        
+
         <div class="panel" style="padding: 30px;">
           <ul class="req-list">
             <li>You must have a registered account on the platform(s) where you want to post.</li>
-            <li>You must have an <a href="https://platform.openai.com/" target="_blank" style="color: var(--brand); text-decoration: underline;">OpenAI API</a> account with a minimum balance of $5.</li>
+            <li>You must have an <a href="https://platform.openai.com/" target="_blank" rel="noopener noreferrer" class="notranslate" style="color: var(--brand); text-decoration: underline;">OpenAI API</a> account with a minimum balance of $5.</li>
             <li>For Facebook and Instagram, a <strong>business account</strong> is required, and both must be connected through Meta.</li>
             <li>We will need access to each platform you want us to work with. <em>Note: You may occasionally need to confirm logins via your phone, so please keep this in mind once we begin.</em></li>
             <li>For a WordPress blog, we will need <strong>administrator access</strong>, and an additional plugin must be installed to allow communication with the automation scenario.</li>
@@ -680,7 +730,7 @@
         <div class="section-head">
           <h2>Frequently Asked Questions</h2>
         </div>
-        
+
         <div style="margin-top: 30px;">
           <div style="border-top: 1px solid var(--stroke); padding: 20px 0;">
             <h3 style="margin:0 0 10px; font-size: 1.1rem;">Do I need technical skills?</h3>
@@ -699,34 +749,60 @@
         <div class="section-head">
           <h2>Get in Touch</h2>
         </div>
-        <p>Have questions or want a custom quote? Send us a message using the form below or email us directly at <a href="mailto:office.lltd@gmail.com" style="color: var(--brand); text-decoration: underline;">office.lltd@gmail.com</a>.</p>
+        <p>Have questions or want a custom quote? Send us a message using the form below or email us directly at <a href="mailto:office.lltd@gmail.com" class="notranslate" style="color: var(--brand); text-decoration: underline;">office.lltd@gmail.com</a>.</p>
 
-        <div style="max-width: 600px; margin-top: 30px;">
+        <form id="autoseo-contact-form" style="max-width: 600px; margin-top: 30px;">
           <div style="display: flex; flex-direction: column; gap: 15px;">
-            <input type="text" placeholder="Your Name" style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%;">
-            <input type="email" placeholder="Your Email" style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%;">
-            <textarea placeholder="How can we help you?" rows="5" style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; resize: vertical;"></textarea>
-            <button class="btn primary" style="padding: 15px; font-size: 1.1rem; border: none; width: 100%;">Send Message</button>
+            <input id="c-name" type="text" placeholder="Your Name" required style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
+            <input id="c-email" type="email" placeholder="Your Email" required style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
+            <textarea id="c-msg" placeholder="How can we help you?" rows="5" required style="padding: 15px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; resize: vertical; font-family: inherit;"></textarea>
+            <button type="submit" class="btn primary" style="padding: 15px; font-size: 1.05rem; width: 100%;">Send Message</button>
           </div>
-        </div>
+        </form>
       </div>
     </section>
-
   </main>
 
   <footer style="border-top: 1px solid var(--stroke); padding: 40px 0; text-align: center; color: var(--muted);">
     <div class="container">
-      <p>&copy; 2026 AI Automation. All rights reserved.</p>
+      <p style="margin: 0 0 10px;">&copy; 2026 AI Automation · <a href="/" class="notranslate" style="color: var(--brand); text-decoration: underline;">VibeVault</a>. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      const reveals = document.querySelectorAll(".reveal");
-      reveals.forEach(element => {
-        element.classList.add("in");
-      });
-    });
+    function bootAutoSEO() {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
+      const form = document.getElementById("autoseo-contact-form");
+      if (form) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const name = document.getElementById("c-name").value.trim();
+          const email = document.getElementById("c-email").value.trim();
+          const msg = document.getElementById("c-msg").value.trim();
+          const subject = encodeURIComponent(`AutoSEO Inquiry from ${name}`);
+          const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
+          window.location.href = `mailto:office.lltd@gmail.com?subject=${subject}&body=${body}`;
+        });
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", bootAutoSEO);
+    } else {
+      bootAutoSEO();
+    }
   </script>
+
+  <!-- Integrated GTranslate Dropdown inside Navbar -->
+  <script>
+    window.gtranslateSettings = {
+      default_language: "en",
+      native_language_names: true,
+      detect_browser_language: true,
+      languages: ["en", "bg", "es", "de", "fr", "pt", "zh-CN", "hi", "ar", "ja"],
+      wrapper_selector: ".gtranslate_wrapper"
+    };
+  </script>
+  <script src="https://cdn.gtranslate.net/widgets/latest/dropdown.js" defer></script>
 </body>
 </html>
