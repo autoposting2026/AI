@@ -1,130 +1,246 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="AI automation for social media and WordPress: posts, videos, and blogs with minimal effort from you. SEO, visibility, and more sales." />
-  <title>AI Automation for Social Media and WordPress — Posts, Videos, Blog</title>
-  <link rel="canonical" href="https://vibevaultco.com/autoseo/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090B" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300,400,600,700&family=Manrope:wght@300,400,500,600,700&display=swap" rel="stylesheet">
+  <title>AI Automation for Social Media &amp; WordPress — Posts, Videos, Blog | VibeVault</title>
+  <meta name="description" content="AI automation for social media and WordPress: posts, videos, and blogs with minimal effort from you. SEO, visibility, and more sales." />
+  <!-- IMPORTANT: Update and uncomment with this page's real URL so it does not conflict with https://vibevaultco.com/autoseo/ -->
+  <!-- <link rel="canonical" href="https://vibevaultco.com/YOUR-PAGE-PATH/" /> -->
+
+  <!-- Browser Tab Favicon (Inline SVG matching VibeVault) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Cpath d='M12 18h10l10 20 10-20h10L32 52 12 18z' fill='%236366F1'/%3E%3Cpath d='M22 18h6l4 9 4-9h6L32 38 22 18z' fill='%232DD4BF'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / X Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VibeVault" />
+  <meta property="og:title" content="AI Automation for Social Media &amp; WordPress — VibeVault" />
+  <meta property="og:description" content="Automated posting for WordPress, TikTok, Instagram, Facebook, and X with SEO copywriting and scheduling." />
+  <meta property="og:image" content="https://vibevaultco.com/assets/img/og-logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- VibeVault Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    :root{
-      --bg: #0b0f14;
-      --panel: rgba(255,255,255,.06);
-      --panel2: rgba(255,255,255,.09);
-      --text: rgba(255,255,255,.92);
-      --muted: rgba(255,255,255,.70);
-      --faint: rgba(255,255,255,.52);
-      --brand: #c7ff6b;
-      --brand2: #7dd3ff;
-      --accent: #ff6bd6;
-      --warn: #ffd36b;
-      --stroke: rgba(255,255,255,.12);
-      --stroke2: rgba(199,255,107,.22);
-      --shadow: 0 30px 80px rgba(0,0,0,.45);
-      --shadow2: 0 12px 30px rgba(0,0,0,.35);
-      --radius: 18px;
-      --radius2: 26px;
+    :root {
+      --bg: #09090B;
+      --surface: #141419;
+      --surface-alt: #1C1C24;
+      --surface-deep: #0E0E13;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --dim: #64748B;
+      --indigo: #6366F1;
+      --indigo-hover: #818CF8;
+      --indigo-soft: rgba(99, 102, 241, 0.16);
+      --mint: #2DD4BF;
+      --mint-hover: #5EEAD4;
+      --mint-soft: rgba(45, 212, 191, 0.13);
+      --border: rgba(255, 255, 255, 0.10);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --shadow: 0 28px 60px rgba(0, 0, 0, 0.48);
+      --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.36);
+      --radius: 16px;
+      --radius-lg: 22px;
       --max: 1180px;
-      --h1: clamp(2.1rem, 4.1vw, 4.2rem);
-      --h2: clamp(1.55rem, 2.5vw, 2.4rem);
-      --h3: clamp(1.1rem, 1.4vw, 1.3rem);
-      --p: clamp(1.0rem, 1.05vw, 1.08rem);
-      --small: .95rem;
     }
 
-    *{box-sizing:border-box}
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+    }
 
     html {
       scroll-behavior: smooth;
       scroll-padding-top: 84px;
     }
 
-    body{
-      margin:0;
-      min-height:100%;
-      font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    body {
+      min-height: 100vh;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       color: var(--text);
-      background: radial-gradient(1200px 700px at 10% -10%, rgba(125,211,255,.18), transparent 60%),
-                  radial-gradient(900px 650px at 95% 10%, rgba(255,107,214,.14), transparent 55%),
-                  radial-gradient(1000px 700px at 40% 110%, rgba(199,255,107,.12), transparent 60%),
-                  linear-gradient(180deg, #070a0f 0%, #0b0f14 55%, #070a0f 100%);
-      overflow-x:hidden;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(900px 540px at 10% -4%, rgba(99, 102, 241, 0.17), transparent 60%),
+        radial-gradient(820px 520px at 90% 8%, rgba(45, 212, 191, 0.13), transparent 56%),
+        radial-gradient(900px 560px at 45% 100%, rgba(99, 102, 241, 0.10), transparent 62%);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
 
-    a{color:inherit; text-decoration:none}
-    .container{max-width:var(--max); margin-inline:auto; padding: clamp(16px, 3vw, 34px);}
-    .grid{display:grid; gap: clamp(14px, 2vw, 22px);}
+    h1, h2, h3, h4 {
+      font-family: "Space Grotesk", system-ui, sans-serif;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
 
-    header{
-      position:sticky; top:0; z-index:50;
-      background: linear-gradient(180deg, rgba(11,15,20,.92) 0%, rgba(11,15,20,.78) 100%);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--stroke);
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin-inline: auto;
+      padding: 0 clamp(16px, 3vw, 28px);
     }
-    .nav{
-      display:flex; align-items:center; justify-content:space-between;
-      gap: 12px;
+
+    .grid {
+      display: grid;
+      gap: clamp(14px, 2vw, 22px);
     }
-    .brandmark{
-      display:flex; align-items:baseline; gap:10px;
-      letter-spacing: .02em;
-      min-width: 210px;
+
+    /* Top Gradient Scroll Progress Bar */
+    #vv-scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, #6366F1 0%, #2DD4BF 55%, #5EEAD4 100%);
+      box-shadow: 0 0 12px rgba(45, 212, 191, 0.55);
+      z-index: 10001;
+      pointer-events: none;
+      will-change: transform;
     }
-    .logo{
-      width: 14px; height: 14px; border-radius: 4px;
-      background: linear-gradient(135deg, var(--brand) 0%, var(--brand2) 60%, var(--accent) 100%);
-      box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 12px 26px rgba(0,0,0,.35);
-      transform: translateY(-1px);
+
+    /* Sticky Obsidian Glass Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(9, 9, 11, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: "Space Grotesk", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text);
       flex-shrink: 0;
     }
-    .brandmark strong{
-      font-family: Fraunces, serif;
-      font-weight: 650;
-      font-size: 1.08rem;
+
+    .brand-logo-svg {
+      width: 28px;
+      height: 28px;
+      display: block;
+      flex-shrink: 0;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .brand:hover .brand-logo-svg {
+      transform: rotate(-8deg) scale(1.08);
+    }
+
+    .brand-tag {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--mint-soft);
+      color: var(--mint);
+      border: 1px solid rgba(45, 212, 191, 0.34);
       white-space: nowrap;
     }
-    .brandmark span{
-      color: var(--muted);
-      font-size: .9rem;
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(12px, 1.5vw, 22px);
+    }
+
+    .main-nav a {
+      color: #CBD5E1;
+      font-size: 0.9rem;
       font-weight: 500;
       white-space: nowrap;
+      transition: color 0.18s ease;
+    }
+    .main-nav a:hover { color: var(--mint); }
+    .main-nav a.nav-back { color: var(--mint); font-weight: 600; }
+    .main-nav a.nav-back:hover { color: var(--mint-hover); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
     }
 
-    nav ul{
-      list-style:none; padding:0; margin:0;
-      display:flex; gap: clamp(6px, 1.2vw, 14px);
-      align-items:center;
-      flex-wrap:wrap;
-      justify-content:flex-end;
-    }
-    nav a{
-      color: var(--muted);
-      font-size: .92rem;
+    .nav-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--indigo);
+      color: #fff;
+      font-size: 0.86rem;
       font-weight: 600;
-      padding: 8px 10px;
-      border-radius: 12px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.28);
       white-space: nowrap;
-      transition: transform .15s ease, background .15s ease, color .15s ease;
+      transition: background-color 0.18s ease, box-shadow 0.2s ease;
     }
-    nav a:hover{
+    .nav-cta-btn:hover {
+      background: var(--indigo-hover);
+      box-shadow: 0 10px 24px rgba(99, 102, 241, 0.38);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
       color: var(--text);
-      background: rgba(255,255,255,.06);
-      transform: translateY(-1px);
+      border-radius: 10px;
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
     }
 
-    .nav-right{
-      display:flex; align-items:center; gap:10px; flex-shrink:0;
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+      padding: 14px 20px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
     }
-    .nav-cta{
-      display:flex; gap:10px; align-items:center;
+    .mobile-nav.is-open { display: flex; }
+    .mobile-nav a {
+      color: #E2E8F0;
+      font-weight: 600;
+      font-size: 0.95rem;
     }
+    .mobile-nav a.nav-back { color: var(--mint); }
 
-    /* Integrated dark-glass GTranslate pill inside the top navbar */
+    /* Integrated Dark-Glass GTranslate Pill (Matching VibeVault) */
     .gtranslate_wrapper {
       display: inline-flex;
       align-items: center;
@@ -134,368 +250,845 @@
       appearance: none;
       -webkit-appearance: none;
       -moz-appearance: none;
-      background-color: rgba(255, 255, 255, 0.06);
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c7ff6b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-color: rgba(20, 20, 25, 0.92);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%232DD4BF' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
-      background-position: right 0.72rem center;
+      background-position: right 0.68rem center;
       background-size: 12px;
-      color: rgba(255, 255, 255, 0.92);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
       border-radius: 999px;
-      padding: 0.44rem 2.05rem 0.44rem 0.88rem;
+      padding: 0.42rem 1.95rem 0.42rem 0.85rem;
       font-family: inherit;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
       line-height: 1.2;
       cursor: pointer;
       transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-      max-width: 146px;
+      max-width: 140px;
     }
     .gtranslate_wrapper select.gt_selector:hover,
     .gtranslate_wrapper select.gt_selector:focus {
       outline: none;
-      border-color: rgba(199, 255, 107, 0.55);
-      box-shadow: 0 0 0 3px rgba(199, 255, 107, 0.14);
-      background-color: rgba(255, 255, 255, 0.10);
+      border-color: rgba(45, 212, 191, 0.65);
+      box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.14);
+      background-color: var(--surface-alt);
     }
     .gtranslate_wrapper select.gt_selector option {
-      background-color: #0b0f14;
-      color: #f8fafc;
+      background-color: var(--surface);
+      color: var(--text);
     }
 
-    .btn{
-      border:1px solid var(--stroke);
-      background: rgba(255,255,255,.04);
+    /* Buttons */
+    .btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.04);
       color: var(--text);
-      padding: 10px 14px;
-      border-radius: 14px;
       font-family: inherit;
       font-weight: 700;
-      letter-spacing: .01em;
-      display:inline-flex;
-      gap:10px;
-      align-items:center;
-      justify-content:center;
-      text-align: center;
+      font-size: 0.94rem;
       line-height: 1.3;
-      cursor:pointer;
-      transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
-      user-select:none;
+      text-align: center;
+      white-space: normal;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, color 0.18s ease;
     }
-    .btn:hover{
-      transform: translateY(-1px);
-      background: rgba(255,255,255,.07);
-      box-shadow: var(--shadow2);
-      border-color: rgba(255,255,255,.18);
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(45, 212, 191, 0.48);
+      box-shadow: var(--shadow-sm);
     }
-    .btn:active{transform: translateY(0px) scale(.99)}
-    .btn.primary{
-      border-color: rgba(199,255,107,.35);
-      background: linear-gradient(135deg, rgba(199,255,107,.22), rgba(125,211,255,.12));
-      box-shadow: 0 18px 44px rgba(0,0,0,.35);
+    .btn:active { transform: scale(0.985); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--indigo) 0%, #4F46E5 100%);
+      border-color: rgba(129, 140, 248, 0.55);
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(99, 102, 241, 0.30);
     }
-    .btn.primary:hover{
-      border-color: rgba(199,255,107,.55);
-      box-shadow: 0 18px 60px rgba(0,0,0,.45);
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--indigo-hover) 0%, var(--indigo) 100%);
+      border-color: rgba(165, 180, 252, 0.7);
+      box-shadow: 0 14px 32px rgba(99, 102, 241, 0.40);
     }
 
-    .pill{
-      display:inline-flex; align-items:center; gap:10px;
-      padding: 8px 12px;
-      border: 1px solid var(--stroke);
-      background: rgba(255,255,255,.04);
-      border-radius: 999px;
-      color: var(--muted);
-      font-weight: 650;
-      font-size: .92rem;
+    .btn-mint {
+      background: linear-gradient(135deg, var(--mint) 0%, #14B8A6 100%);
+      border-color: rgba(45, 212, 191, 0.65);
+      color: #09090B;
+      box-shadow: 0 10px 26px rgba(45, 212, 191, 0.24);
     }
-    .dot{
-      width: 8px; height: 8px; border-radius: 99px;
-      background: var(--brand);
-      box-shadow: 0 0 0 4px rgba(199,255,107,.12);
+    .btn-mint:hover {
+      background: linear-gradient(135deg, var(--mint-hover) 0%, var(--mint) 100%);
+      color: #09090B;
+      box-shadow: 0 14px 32px rgba(45, 212, 191, 0.34);
+    }
+
+    .btn-primary::before,
+    .btn-mint::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        115deg,
+        transparent 0%,
+        transparent 35%,
+        rgba(255, 255, 255, 0.26) 50%,
+        transparent 65%,
+        transparent 100%
+      );
+      transform: translateX(-120%);
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .btn-primary:hover::before,
+    .btn-mint:hover::before {
+      transform: translateX(120%);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.82rem;
+    }
+
+    /* Pill / Eyebrow */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(45, 212, 191, 0.32);
+      background: var(--mint-soft);
+      color: var(--mint);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+    }
+    .pill-neutral {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.04);
+      color: #CBD5E1;
+      font-weight: 600;
+    }
+
+    .dot {
+      position: relative;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--mint);
       flex-shrink: 0;
     }
+    .dot::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 999px;
+      border: 2px solid var(--mint);
+      opacity: 0;
+      animation: vvRadarPing 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
 
-    .hero{
-      padding-top: clamp(18px, 3.2vw, 36px);
-      padding-bottom: clamp(32px, 5vw, 64px);
+    @keyframes vvRadarPing {
+      0% { transform: scale(0.8); opacity: 0.78; }
+      75%, 100% { transform: scale(2.15); opacity: 0; }
     }
-    .hero-grid{
-      grid-template-columns: 1.1fr .9fr;
-      align-items:stretch;
+
+    /* Ambient Hero Orbs */
+    .hero {
+      position: relative;
+      overflow-x: clip;
+      padding: clamp(44px, 6vw, 76px) 0 clamp(40px, 5vw, 68px);
     }
-    .hero h1{
-      font-family: Fraunces, serif;
-      font-weight: 650;
-      font-size: var(--h1);
-      line-height: 1.04;
-      margin: 14px 0 14px;
-      letter-spacing: -0.02em;
+    .vv-orb {
+      position: absolute;
+      border-radius: 999px;
+      pointer-events: none;
+      filter: blur(74px);
+      opacity: 0.28;
+      z-index: 0;
     }
-    .lead{
-      font-size: var(--p);
+    .vv-orb-1 {
+      width: 300px;
+      height: 300px;
+      top: 4%;
+      left: -60px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.75) 0%, transparent 70%);
+    }
+    .vv-orb-2 {
+      width: 280px;
+      height: 280px;
+      bottom: 6%;
+      right: -50px;
+      background: radial-gradient(circle, rgba(45, 212, 191, 0.65) 0%, transparent 70%);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      grid-template-columns: 1.12fr 0.88fr;
+      align-items: center;
+      gap: clamp(24px, 4vw, 44px);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.65rem);
+      font-weight: 700;
+      line-height: 1.07;
+      margin: 16px 0 16px;
+    }
+
+    .grad-text {
+      background: linear-gradient(95deg, #818CF8 0%, var(--mint) 55%, #99F6E4 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead {
+      font-size: clamp(0.98rem, 1.3vw, 1.08rem);
       color: var(--muted);
       line-height: 1.65;
-      max-width: 60ch;
+      max-width: 58ch;
       margin: 0 0 18px;
     }
+    .lead em {
+      color: #E2E8F0;
+      font-style: normal;
+      font-weight: 500;
+    }
 
-    .hero-actions{
-      display:flex;
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
       gap: 12px;
-      align-items:center;
-      flex-wrap:wrap;
-      margin-top: 16px;
-    }
-
-    .trustline{
-      display:flex; gap: 12px; flex-wrap:wrap; align-items:center;
+      align-items: center;
       margin-top: 22px;
-      color: var(--faint);
-      font-size: .95rem;
     }
-    .trustline b{color: rgba(255,255,255,.78); font-weight: 800}
 
-    .panel{
-      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
-      border: 1px solid var(--stroke);
-      border-radius: var(--radius2);
+    .trustline {
+      display: flex;
+      gap: 10px 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 24px;
+      color: var(--dim);
+      font-size: 0.9rem;
+    }
+    .trustline b {
+      color: #E2E8F0;
+      font-weight: 700;
+    }
+
+    /* Interactive Spotlight Cards (Matching VibeVault) */
+    .panel,
+    .feature,
+    .faq-item {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      --mx: 50%;
+      --my: 50%;
+      --spot-opacity: 0;
+      transition: border-color 0.22s ease, box-shadow 0.26s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .panel::after,
+    .feature::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: var(--spot-opacity);
+      transition: opacity 0.28s ease;
+      background: radial-gradient(
+        380px circle at var(--mx) var(--my),
+        rgba(45, 212, 191, 0.12),
+        rgba(99, 102, 241, 0.08) 40%,
+        transparent 70%
+      );
+      z-index: 0;
+    }
+    .panel > *,
+    .feature > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .panel {
       box-shadow: var(--shadow);
-      overflow:hidden;
-      position:relative;
     }
-    .panel::before{
-      content:"";
-      position:absolute; inset:-2px;
-      background: radial-gradient(600px 300px at 20% 0%, rgba(199,255,107,.16), transparent 60%),
-                  radial-gradient(500px 380px at 90% 20%, rgba(125,211,255,.14), transparent 55%),
-                  radial-gradient(420px 420px at 60% 110%, rgba(255,107,214,.10), transparent 60%);
-      pointer-events:none;
-      filter: saturate(1.1);
+    .panel-hero {
+      background:
+        radial-gradient(500px 260px at 90% 0%, rgba(45, 212, 191, 0.13), transparent 62%),
+        radial-gradient(460px 280px at 10% 100%, rgba(99, 102, 241, 0.16), transparent 62%),
+        var(--surface);
+      border-color: var(--border-strong);
     }
-    .panel-inner{position:relative; padding: clamp(16px, 2.6vw, 26px);}
+    .panel-inner {
+      padding: clamp(20px, 2.8vw, 28px);
+    }
 
-    .map{
-      display:grid;
-      grid-template-columns: 1fr;
+    /* Workflow Visualization Aside */
+    .map {
+      display: grid;
       gap: 14px;
     }
-    .map-top{
-      display:flex; align-items:flex-start; justify-content:space-between; gap: 12px; flex-wrap:wrap;
+    .map-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .map-title{
-      display:flex; flex-direction:column; gap: 6px;
+    .map-title h3 {
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-bottom: 4px;
     }
-    .map-title h3{
-      margin:0;
-      font-size: var(--h3);
-      letter-spacing: .01em;
-      color: rgba(255,255,255,.90);
+    .map-title p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.5;
     }
-    .map-title p{margin:0; color: var(--muted); font-size: .95rem; line-height:1.5}
-
-    .map-rail{
-      border-top: 1px dashed rgba(255,255,255,.18);
-      margin-top: 10px;
+    .map-rail {
+      border-top: 1px solid var(--border);
       padding-top: 16px;
-      display:grid;
+      display: grid;
       gap: 12px;
     }
-    .node{
-      display:grid;
-      grid-template-columns: 40px 1fr;
+    .node {
+      display: grid;
+      grid-template-columns: 42px 1fr;
       gap: 12px;
-      align-items:center;
-      padding: 10px 12px;
-      border-radius: 16px;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(0,0,0,.18);
-      backdrop-filter: blur(10px);
-      transition: transform .15s ease, border-color .15s ease, background .15s ease;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-deep);
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
-    .node:hover{
-      transform: translateY(-1px);
-      border-color: rgba(199,255,107,.25);
-      background: rgba(0,0,0,.22);
+    .node:hover {
+      transform: translateX(3px);
+      border-color: rgba(45, 212, 191, 0.40);
+      background: var(--surface-alt);
     }
-    .icon{
-      width: 40px; height: 40px; border-radius: 14px;
-      display:grid; place-items:center;
-      background: linear-gradient(135deg, rgba(199,255,107,.20), rgba(125,211,255,.10));
-      border: 1px solid rgba(199,255,107,.18);
-      box-shadow: 0 12px 30px rgba(0,0,0,.25);
+    .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(45, 212, 191, 0.14));
+      border: 1px solid rgba(99, 102, 241, 0.35);
     }
-    .node b{display:block; font-weight: 850; color: rgba(255,255,255,.90)}
-    .node span{display:block; color: var(--muted); font-size: .92rem; margin-top: 3px}
+    .node b {
+      display: block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .node span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 2px;
+    }
 
-    section[id]{
-      padding: clamp(28px, 4.5vw, 60px) 0;
+    /* Sections */
+    section[id] {
+      padding: clamp(44px, 6vw, 76px) 0;
       scroll-margin-top: 84px;
     }
-    .section-head{
-      display:flex; justify-content:space-between; align-items:flex-end; gap: 18px;
-      margin-bottom: clamp(14px, 2.5vw, 20px);
-    }
-    .section-head h2{
-      font-family: Fraunces, serif;
-      font-size: var(--h2);
-      margin:0;
-      letter-spacing:-.01em;
-      line-height:1.08;
+    .section-band {
+      background: rgba(20, 20, 25, 0.48);
+      border-y: 1px solid var(--border);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
-    .feature-list{
-      display:grid;
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mint);
+      margin-bottom: 8px;
+    }
+    .section-head {
+      margin-bottom: 24px;
+      max-width: 720px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      line-height: 1.12;
+      margin-bottom: 8px;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* Features Grid */
+    .feature-list {
+      display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-top: 22px;
+      gap: 18px;
     }
-    .feature{
-      padding: 22px;
-      border-radius: 18px;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.03);
+    .feature {
+      padding: 24px;
+      border-radius: var(--radius);
     }
-    .feature h3{
-      margin:0 0 10px;
-      font-size: 1.2rem;
-      letter-spacing:.01em;
-      color: var(--brand2);
+    .feature:hover {
+      border-color: rgba(45, 212, 191, 0.40);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
     }
-    .feature p{margin:0; color: var(--muted); line-height:1.6; font-size: .96rem}
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+      background: var(--indigo-soft);
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      color: var(--mint);
+    }
+    .feature h3 {
+      font-size: 1.18rem;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.94rem;
+    }
 
-    .timeline{
-      margin-top: 26px;
-      border-top: 1px solid var(--stroke);
+    /* Timeline */
+    .timeline {
+      border-top: 1px solid var(--border);
     }
-    .step{
-      display:grid;
-      grid-template-columns: 160px 1fr;
+    .step {
+      display: grid;
+      grid-template-columns: 140px 1fr;
       gap: 18px;
       padding: 22px 0;
-      border-bottom: 1px solid var(--stroke);
+      border-bottom: 1px solid var(--border);
+      align-items: start;
     }
-    .step .k{
-      color: rgba(255,255,255,.86);
-      font-weight: 900;
-      letter-spacing:.02em;
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
-      font-size: .85rem;
+      background: var(--indigo-soft);
+      color: #A5B4FC;
+      border: 1px solid rgba(99, 102, 241, 0.35);
     }
-    .step h3{
-      margin:0 0 6px;
-      font-size: 1.1rem;
-      letter-spacing:.01em;
+    .step h3 {
+      font-size: 1.18rem;
+      margin-bottom: 6px;
+      color: var(--text);
     }
-    .step p{margin:0; color: var(--muted); line-height:1.65; font-size: .98rem}
-
-    .pricing{
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      align-items:stretch;
-      margin-top: 26px;
-    }
-    .price{
-      display:flex; flex-direction:column; gap: 12px;
-      height: 100%;
-    }
-    .price .big{
-      font-family: Fraunces, serif;
-      font-size: clamp(2.0rem, 3.5vw, 3.0rem);
-      letter-spacing: -0.02em;
+    .step p {
       margin: 0;
-      color: var(--brand);
-    }
-    .price .sub{
-      margin:0;
       color: var(--muted);
-      line-height:1.6;
-    }
-    .price ul{
-      margin: 14px 0;
-      padding-left: 18px;
-      color: var(--muted);
-      line-height:1.8;
-      flex-grow: 1;
+      line-height: 1.65;
+      font-size: 0.96rem;
     }
 
+    .workflow-showcase {
+      margin-top: 38px;
+      text-align: center;
+      border-top: 1px dashed rgba(255, 255, 255, 0.14);
+      padding-top: 32px;
+    }
+    .workflow-showcase h3 {
+      font-size: 1.3rem;
+      margin-bottom: 18px;
+      color: var(--text);
+    }
+    .workflow-showcase img {
+      width: 100%;
+      max-width: 900px;
+      height: auto;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+      background: var(--surface);
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Requirements */
     .req-list {
-      list-style-type: none;
+      list-style: none;
       padding: 0;
       margin: 0;
+      display: grid;
+      gap: 14px;
     }
     .req-list li {
       position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: var(--muted);
-      line-height: 1.7;
-      font-size: 1.02rem;
-    }
-    .req-list li:last-child {
-      margin-bottom: 0;
+      padding-left: 34px;
+      color: #CBD5E1;
+      line-height: 1.65;
+      font-size: 0.98rem;
     }
     .req-list li::before {
       content: "✓";
       position: absolute;
       left: 0;
-      top: 0;
-      color: var(--brand);
-      font-weight: bold;
-      font-size: 1.15rem;
+      top: 2px;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--mint-soft);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      color: var(--mint);
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+    .req-list a {
+      color: var(--mint);
+      text-decoration: underline;
+    }
+    .req-list a:hover { color: var(--mint-hover); }
+
+    /* Pricing */
+    .pricing {
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      align-items: stretch;
+    }
+    .price-panel {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .price-panel:hover {
+      border-color: rgba(99, 102, 241, 0.45);
+      transform: translateY(-4px);
+    }
+    .price-panel.is-featured {
+      border-color: rgba(45, 212, 191, 0.48);
+      background:
+        radial-gradient(420px 240px at 90% 0%, rgba(45, 212, 191, 0.14), transparent 62%),
+        var(--surface);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.52), 0 0 32px -12px rgba(45, 212, 191, 0.28);
+    }
+    .featured-badge {
+      display: inline-block;
+      align-self: flex-start;
+      margin-bottom: 10px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: #09090B;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .price-panel h3 {
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+    .price-big {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.1rem, 3.4vw, 2.8rem);
+      font-weight: 700;
+      color: var(--mint);
+      margin: 4px 0 8px;
+      line-height: 1.05;
+    }
+    .price-big span {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .price-sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+    .price-panel ul {
+      list-style: none;
+      margin: 18px 0 22px;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--border);
+      color: #CBD5E1;
+      font-size: 0.92rem;
+      display: grid;
+      gap: 10px;
+      flex-grow: 1;
+    }
+    .price-panel li {
+      position: relative;
+      padding-left: 22px;
+    }
+    .price-panel li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--mint);
+      font-weight: 800;
     }
 
+    /* Cross-sell strip under pricing */
+    .alt-apps-strip {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+    .alt-apps-strip a {
+      color: var(--mint);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .alt-apps-strip a:hover { color: var(--mint-hover); }
+
+    /* FAQ Accordions (Matching /autoseo/) */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+    details.faq-item {
+      border-radius: var(--radius);
+    }
+    details.faq-item:hover {
+      border-color: rgba(45, 212, 191, 0.36);
+    }
+    details.faq-item summary {
+      padding: 18px 20px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    .faq-chevron {
+      color: var(--mint);
+      font-size: 0.9rem;
+      flex-shrink: 0;
+      transition: transform 0.22s ease;
+    }
+    details.faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+    .faq-body {
+      padding: 14px 20px 18px;
+      border-top: 1px solid var(--border);
+      color: #CBD5E1;
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    /* Contact Form */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: clamp(24px, 4vw, 44px);
+      align-items: start;
+    }
+    .contact-direct-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: grid;
+      gap: 12px;
+    }
+    .contact-email {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--mint);
+      word-break: break-word;
+    }
+    .contact-email:hover { color: var(--mint-hover); text-decoration: underline; }
+
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: clamp(20px, 3vw, 28px);
+      box-shadow: var(--shadow-sm);
+    }
+    .form-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .form-input {
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-deep);
+      color: var(--text);
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.96rem;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .form-input:focus {
+      border-color: var(--mint);
+      box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.15);
+    }
+    .form-input::placeholder { color: var(--dim); }
+    textarea.form-input { resize: vertical; }
     .form-status {
-      margin: 4px 0 0;
-      font-size: .95rem;
-      color: var(--brand);
+      margin: 2px 0 0;
+      font-size: 0.9rem;
+      color: var(--mint);
       min-height: 1.3em;
     }
 
-    @media (max-width: 960px){
-      .hero-grid{grid-template-columns: 1fr}
-      .step{grid-template-columns: 1fr; gap: 8px}
-      .brandmark{min-width:auto}
-      .brandmark span{display:none}
-      nav ul{display:none}
-      .nav-cta {display:none}
+    /* Footer (Matching VibeVault) */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 40px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 460px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links a {
+      color: #CBD5E1;
+      transition: color 0.18s ease;
+    }
+    .footer-links a:hover { color: var(--mint); }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .main-nav,
+      .nav-cta-btn { display: none; }
+      .nav-toggle { display: inline-flex; }
+      .hero-grid,
+      .contact-wrap { grid-template-columns: 1fr; }
+      .step { grid-template-columns: 1fr; gap: 8px; }
+    }
+    @media (max-width: 640px) {
+      .brand-tag { display: none; }
       .hero-actions { flex-direction: column; align-items: stretch; }
-      .hero-actions .btn { width: 100%; }
-      .nav{gap:8px}
+      .hero-actions .btn,
+      .price-panel .btn { width: 100%; }
+      .vv-orb { opacity: 0.2; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot::after { animation: none !important; }
+      .panel, .feature, .node, .btn-primary::before, .btn-mint::before { transition: none !important; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brandmark" href="#top" aria-label="Home">
-        <span class="logo" aria-hidden="true"></span>
-        <strong>AI Automation</strong>
-        <span>for WordPress &amp; Social</span>
+  <div id="vv-scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="https://vibevaultco.com/" aria-label="VibeVault Home">
+        <svg class="brand-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#141419" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+          <path d="M12 18H22L32 38L42 18H52L32 52L12 18Z" fill="#6366F1" />
+          <path d="M22 18H28L32 27L36 18H42L32 38L22 18Z" fill="#2DD4BF" />
+        </svg>
+        <span class="notranslate">VibeVault</span>
+        <span class="brand-tag">AI Automation</span>
       </a>
 
-      <nav aria-label="Main Navigation">
-        <ul>
-          <li><a href="/">← <span class="notranslate">VibeVault</span></a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#how">How it works</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="https://vibevaultco.com/" class="nav-back">← Main Vault</a>
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
       </nav>
 
-      <div class="nav-right">
+      <div class="header-actions">
         <div class="gtranslate_wrapper" aria-label="Language switcher"></div>
-        <div class="nav-cta">
-          <a class="btn" href="#pricing">View Pricing</a>
-          <a class="btn primary" href="#contact">Book a Call</a>
-        </div>
+        <a class="nav-cta-btn" href="#contact">Book a Call</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
       </div>
     </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="https://vibevaultco.com/" class="nav-back">← Main Vault</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
   <main id="top">
+    <!-- Hero -->
     <section class="hero">
+      <div class="vv-orb vv-orb-1" aria-hidden="true"></div>
+      <div class="vv-orb vv-orb-2" aria-hidden="true"></div>
+
       <div class="container">
         <div class="grid hero-grid">
           <div>
@@ -505,37 +1098,37 @@
             </span>
 
             <h1>
-              AI automation for posts, videos, and blogs — with minimal effort from you.
+              AI automation for <span class="grad-text">posts, videos, and blogs</span> — with minimal effort from you.
             </h1>
 
             <p class="lead">
               Suitable for small and medium websites that want constant activity on social media and SEO-optimized content in WordPress — for more visibility and sales.
-              <br><br>
-              <em style="color: rgba(255,255,255,0.85);">I automated all of my own social media posting this way and decided to share my knowledge to help small businesses grow.</em>
+              <br /><br />
+              <em>I automated all of my own social media posting this way and decided to share my knowledge to help small businesses grow.</em>
             </p>
 
             <div class="hero-actions">
-              <a class="btn primary" href="#contact">Get an automation plan</a>
+              <a class="btn btn-mint" href="#contact">Get an automation plan →</a>
               <a class="btn" href="#how">See an example process</a>
             </div>
 
             <div class="trustline" aria-label="Brief information">
-              <span><b class="notranslate">WordPress.org</b> <span>focus</span></span>
+              <span><b class="notranslate">WordPress.org</b> focus</span>
               <span>•</span>
-              <span><b class="notranslate">TikTok / IG / FB / X</b> <span>and more</span></span>
+              <span><b class="notranslate">TikTok / IG / FB / X</b> and more</span>
               <span>•</span>
-              <span><b>Drafts or Direct</b> <span>publishing</span></span>
+              <span><b>Drafts or Direct</b> publishing</span>
             </div>
           </div>
 
-          <aside class="panel" aria-label="Automation visualization">
+          <aside class="panel panel-hero" aria-label="Automation visualization">
             <div class="panel-inner map">
               <div class="map-top">
                 <div class="map-title">
                   <h3>One folder. Many channels.</h3>
                   <p>Upload a file once — the system publishes everywhere on schedule, with SEO text and hashtags.</p>
                 </div>
-                <span class="pill" title="Integrations">
+                <span class="pill pill-neutral" title="Integrations">
                   <span class="dot" aria-hidden="true"></span>
                   <span><span class="notranslate">Dropbox</span> → Social</span>
                 </span>
@@ -545,9 +1138,9 @@
                 <div class="node" role="listitem">
                   <div class="icon" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <path d="M12 2l7 4-7 4-7-4 7-4Z" stroke="rgba(255,255,255,.85)" stroke-width="1.5"/>
-                      <path d="M5 10l7 4 7-4" stroke="rgba(255,255,255,.65)" stroke-width="1.5"/>
-                      <path d="M5 14l7 4 7-4" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
+                      <path d="M12 2l7 4-7 4-7-4 7-4Z" stroke="#2DD4BF" stroke-width="1.6" />
+                      <path d="M5 10l7 4 7-4" stroke="#F8FAFC" stroke-width="1.5" stroke-opacity="0.8" />
+                      <path d="M5 14l7 4 7-4" stroke="#818CF8" stroke-width="1.5" />
                     </svg>
                   </div>
                   <div>
@@ -559,9 +1152,9 @@
                 <div class="node" role="listitem">
                   <div class="icon" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <path d="M12 6v6l4 2" stroke="rgba(255,255,255,.85)" stroke-width="1.6" stroke-linecap="round"/>
-                      <path d="M21 12a9 9 0 1 1-3.1-6.7" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>
-                      <path d="M21 4v5h-5" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round"/>
+                      <path d="M12 6v6l4 2" stroke="#2DD4BF" stroke-width="1.7" stroke-linecap="round" />
+                      <path d="M21 12a9 9 0 1 1-3.1-6.7" stroke="#F8FAFC" stroke-width="1.5" stroke-opacity="0.7" />
+                      <path d="M21 4v5h-5" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round" />
                     </svg>
                   </div>
                   <div>
@@ -573,10 +1166,10 @@
                 <div class="node" role="listitem">
                   <div class="icon" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <path d="M4 7h16" stroke="rgba(255,255,255,.75)" stroke-width="1.5" stroke-linecap="round"/>
-                      <path d="M4 12h10" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round"/>
-                      <path d="M4 17h13" stroke="rgba(255,255,255,.45)" stroke-width="1.5" stroke-linecap="round"/>
-                      <path d="M17 10l3 3-6 6H11v-3l6-6Z" stroke="rgba(199,255,107,.85)" stroke-width="1.4" stroke-linejoin="round"/>
+                      <path d="M4 7h16" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.85" />
+                      <path d="M4 12h10" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.6" />
+                      <path d="M4 17h13" stroke="#818CF8" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M17 10l3 3-6 6H11v-3l6-6Z" stroke="#2DD4BF" stroke-width="1.5" stroke-linejoin="round" />
                     </svg>
                   </div>
                   <div>
@@ -591,54 +1184,77 @@
       </div>
     </section>
 
+    <!-- Services -->
     <section id="services">
       <div class="container">
         <div class="section-head">
+          <span class="section-kicker">What We Build</span>
           <h2>Our Services</h2>
+          <p>We offer comprehensive solutions to automate your content, so you can focus on growing your business.</p>
         </div>
-        <p style="margin:0; color: var(--muted); line-height:1.6;">We offer comprehensive solutions to automate your content, so you can focus on growing your business.</p>
 
         <div class="feature-list">
           <div class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M4 7h16M4 12h12M4 17h9" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
             <h3>AI Text Generation</h3>
             <p>Automatically create engaging, SEO-optimized articles for your WordPress blog and social media profiles.</p>
           </div>
+
           <div class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8" stroke="#2DD4BF" stroke-width="1.7" />
+                <path d="M12 8v4l3 2" stroke="#F8FAFC" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </div>
             <h3>Automated Publishing</h3>
             <p>We connect your profiles and publish according to a pre-set schedule during peak activity hours.</p>
           </div>
+
           <div class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="5" width="18" height="14" rx="3" stroke="#2DD4BF" stroke-width="1.7" />
+                <path d="M10 9.5l5 2.5-5 2.5v-5Z" fill="#2DD4BF" />
+              </svg>
+            </div>
             <h3>Video &amp; Images</h3>
-            <p>The system automatically processes your files from Dropbox and formats them for TikTok, Reels, and Shorts.</p>
+            <p>The system automatically processes your files from <span class="notranslate">Dropbox</span> and formats them for <span class="notranslate">TikTok</span>, Reels, and Shorts.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="how" style="background: rgba(255,255,255,0.02);">
+    <!-- How It Works -->
+    <section id="how" class="section-band">
       <div class="container">
         <div class="section-head">
+          <span class="section-kicker">3-Step Workflow</span>
           <h2>How the process works</h2>
+          <p>Easy, fast, and no technical skills required.</p>
         </div>
-        <p style="margin:0; color: var(--muted); line-height:1.6;">Easy, fast, and no technical skills required.</p>
 
         <div class="timeline">
           <div class="step">
-            <span class="k">Step 1</span>
+            <span class="step-badge">Step 1</span>
             <div>
               <h3>Upload raw files</h3>
-              <p>Simply drop your videos or photos into a shared folder (e.g., Dropbox or Google Drive).</p>
+              <p>Simply drop your videos or photos into a shared folder (e.g., <span class="notranslate">Dropbox</span> or Google Drive).</p>
             </div>
           </div>
           <div class="step">
-            <span class="k">Step 2</span>
+            <span class="step-badge">Step 2</span>
             <div>
               <h3>AI Processing</h3>
               <p>Our AI analyzes the content, generates descriptions, hashtags, and SEO titles automatically.</p>
             </div>
           </div>
           <div class="step">
-            <span class="k">Step 3</span>
+            <span class="step-badge">Step 3</span>
             <div>
               <h3>Publishing &amp; Analytics</h3>
               <p>Your content is distributed across all your channels, and you receive a performance report.</p>
@@ -646,164 +1262,295 @@
           </div>
         </div>
 
-        <div style="margin-top: 40px; text-align: center; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 32px;">
-          <h3 style="margin: 0 0 18px; font-size: 1.3rem; color: var(--text);">Example Automation Workflow</h3>
+        <div class="workflow-showcase">
+          <h3>Example Automation Workflow</h3>
           <img
             src="example-ai-automation.jpg"
             onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/example-ai-automation.jpg';}"
             alt="Example AI Automation Workflow"
-            style="width: 100%; max-width: 900px; height: auto; border-radius: 16px; border: 1px solid var(--stroke); box-shadow: var(--shadow); background: rgba(255,255,255,0.04);"
-          >
+            loading="lazy"
+          />
         </div>
       </div>
     </section>
 
-    <section id="requirements" style="border-top: 1px solid var(--stroke);">
+    <!-- Requirements -->
+    <section id="requirements">
       <div class="container">
         <div class="section-head">
+          <span class="section-kicker">Before We Start</span>
           <h2>Requirements</h2>
+          <p>Before we can begin automating your content, please ensure the following requirements are met:</p>
         </div>
-        <p style="margin: 0 0 22px; color: var(--muted); line-height:1.6;">Before we can begin automating your content, please ensure the following requirements are met:</p>
 
-        <div class="panel" style="padding: 26px;">
-          <ul class="req-list">
-            <li>You must have a registered account on the platform(s) where you want to post.</li>
-            <li>You must have an <a href="https://platform.openai.com/" target="_blank" rel="noopener noreferrer" class="notranslate" style="color: var(--brand); text-decoration: underline;">OpenAI API</a> account with a minimum balance of $5.</li>
-            <li>For Facebook and Instagram, a <strong>business account</strong> is required, and both must be connected through Meta.</li>
-            <li>We will need access to each platform you want us to work with. <em>Note: You may occasionally need to confirm logins via your phone, so please keep this in mind once we begin.</em></li>
-            <li>For a WordPress blog, we will need <strong>administrator access</strong>, and an additional plugin must be installed to allow communication with the automation scenario.</li>
-          </ul>
+        <div class="panel">
+          <div class="panel-inner">
+            <ul class="req-list">
+              <li>You must have a registered account on the platform(s) where you want to post.</li>
+              <li>You must have an <a href="https://platform.openai.com/" target="_blank" rel="noopener noreferrer" class="notranslate">OpenAI API</a> account with a minimum balance of $5.</li>
+              <li>For Facebook and Instagram, a <strong>business account</strong> is required, and both must be connected through Meta.</li>
+              <li>We will need access to each platform you want us to work with. <em>Note: You may occasionally need to confirm logins via your phone, so please keep this in mind once we begin.</em></li>
+              <li>For a WordPress blog, we will need <strong>administrator access</strong>, and an additional plugin must be installed to allow communication with the automation scenario.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="pricing" style="background: rgba(255,255,255,0.02);">
+    <!-- Pricing -->
+    <section id="pricing" class="section-band">
       <div class="container">
         <div class="section-head">
+          <span class="section-kicker">Done-For-You Automation</span>
           <h2>Pricing Plans</h2>
+          <p>Choose a plan that fits your business needs.</p>
         </div>
-        <p style="margin:0; color: var(--muted); line-height:1.6;">Choose a plan that fits your business needs.</p>
 
         <div class="grid pricing">
-          <div class="panel">
-            <div class="panel-inner price">
+          <div class="panel price-panel">
+            <div class="panel-inner" style="display:flex;flex-direction:column;height:100%;">
               <h3>Starter Plan</h3>
-              <p class="big">&euro;99<span style="font-size: 1rem; color: var(--muted)"> / mo</span></p>
-              <p class="sub">Perfect for small businesses and personal blogs.</p>
+              <p class="price-big">&euro;99<span> / mo</span></p>
+              <p class="price-sub">Perfect for small businesses and personal blogs.</p>
               <ul>
                 <li>Up to 15 posts per month</li>
                 <li>Automation for 2 social networks</li>
                 <li>WordPress integration</li>
                 <li>Basic AI copywriting</li>
               </ul>
-              <a class="btn" href="#contact" style="margin-top: 12px;">Choose Plan</a>
+              <a class="btn" href="#contact" style="width:100%;">Choose Plan</a>
             </div>
           </div>
 
-          <div class="panel" style="border-color: rgba(199,255,107,.45);">
-            <div class="panel-inner price">
-              <span class="pill" style="align-self: flex-start; margin-bottom: 6px; background: rgba(199,255,107,.14); color: var(--brand); border-color: transparent;">Most Popular</span>
+          <div class="panel price-panel is-featured">
+            <div class="panel-inner" style="display:flex;flex-direction:column;height:100%;">
+              <span class="featured-badge">Most Popular</span>
               <h3>Pro Plan</h3>
-              <p class="big">&euro;199<span style="font-size: 1rem; color: var(--muted)"> / mo</span></p>
-              <p class="sub">For growing brands that need maximum coverage.</p>
+              <p class="price-big">&euro;199<span> / mo</span></p>
+              <p class="price-sub">For growing brands that need maximum coverage.</p>
               <ul>
                 <li>Up to 30 posts per month</li>
-                <li>All social networks (TikTok, IG, FB, X)</li>
+                <li>All social networks (<span class="notranslate">TikTok, IG, FB, X</span>)</li>
                 <li>Expert-level SEO optimization</li>
                 <li>24/7 priority support</li>
               </ul>
-              <a class="btn primary" href="#contact" style="margin-top: 12px;">Choose Plan</a>
+              <a class="btn btn-mint" href="#contact" style="width:100%;">Choose Plan →</a>
             </div>
           </div>
 
-          <div class="panel">
-            <div class="panel-inner price">
+          <div class="panel price-panel">
+            <div class="panel-inner" style="display:flex;flex-direction:column;height:100%;">
               <h3>Custom Setup</h3>
-              <p class="big">Custom<span style="font-size: 1rem; color: var(--muted)"> / one-time</span></p>
-              <p class="sub">For businesses that want a tailored system they own entirely.</p>
+              <p class="price-big">Custom<span> / one-time</span></p>
+              <p class="price-sub">For businesses that want a tailored system they own entirely.</p>
               <ul>
                 <li>One-time setup fee</li>
                 <li>Custom workflow creation</li>
                 <li>Maintenance if needed (from &euro;50/mo)</li>
                 <li>Full handover</li>
               </ul>
-              <a class="btn" href="#contact" style="margin-top: 12px;">Get a Quote</a>
+              <a class="btn" href="#contact" style="width:100%;">Get a Quote</a>
             </div>
           </div>
         </div>
+
+        <div class="alt-apps-strip">
+          <span>Prefer self-serve SaaS apps? Check out our live standalone tools inside <span class="notranslate">VibeVault</span>:</span>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;">
+            <a href="https://vibevaultco.com/autoseo/">AutoSEO (€31/mo) →</a>
+            <a href="https://vibevaultco.com/cadence/" style="color:#A5B4FC;">Cadence (€24.50/mo) →</a>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- FAQ -->
     <section id="faq">
       <div class="container">
         <div class="section-head">
+          <span class="section-kicker">Questions &amp; Answers</span>
           <h2>Frequently Asked Questions</h2>
         </div>
 
-        <div style="margin-top: 24px;">
-          <div style="border-top: 1px solid var(--stroke); padding: 20px 0;">
-            <h3 style="margin:0 0 10px; font-size: 1.1rem;">Do I need technical skills?</h3>
-            <p style="margin:0; color: var(--muted); line-height:1.6;">No, the system is designed to be as user-friendly as possible. All you have to do is upload your files to a specific folder.</p>
-          </div>
-          <div style="border-top: 1px solid var(--stroke); border-bottom: 1px solid var(--stroke); padding: 20px 0;">
-            <h3 style="margin:0 0 10px; font-size: 1.1rem;">Can I edit the texts before publishing?</h3>
-            <p style="margin:0; color: var(--muted); line-height:1.6;">Yes! All generated texts can be saved as Drafts so you can review and approve them manually before they go live.</p>
-          </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>Do I need technical skills?</span>
+              <span class="faq-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="faq-body">
+              No, the system is designed to be as user-friendly as possible. All you have to do is upload your files to a specific folder.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Can I edit the texts before publishing?</span>
+              <span class="faq-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="faq-body">
+              Yes! All generated texts can be saved as Drafts so you can review and approve them manually before they go live.
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section id="contact" style="background: rgba(255,255,255,0.02);">
+    <!-- Contact -->
+    <section id="contact" class="section-band">
       <div class="container">
-        <div class="section-head">
-          <h2>Get in Touch</h2>
-        </div>
-        <p style="margin:0; color: var(--muted); line-height:1.6;">Have questions or want a custom quote? Send us a message using the form below or email us directly at <a href="mailto:office.lltd@gmail.com" class="notranslate" style="color: var(--brand); text-decoration: underline;">office.lltd@gmail.com</a>.</p>
+        <div class="contact-wrap">
+          <div>
+            <span class="section-kicker">Direct Line</span>
+            <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:10px;">Get in Touch</h2>
+            <p style="margin:0 0 22px;color:var(--muted);line-height:1.65;">
+              Have questions or want a custom quote? Send us a message using the form or email us directly — no third-party trackers.
+            </p>
 
-        <form id="autoseo-contact-form" style="max-width: 600px; margin-top: 24px;">
-          <div style="display: flex; flex-direction: column; gap: 14px;">
-            <input id="c-name" type="text" placeholder="Your Name" required style="padding: 14px 16px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
-            <input id="c-email" type="email" placeholder="Your Email" required style="padding: 14px 16px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; font-family: inherit;">
-            <textarea id="c-msg" placeholder="How can we help you?" rows="5" required style="padding: 14px 16px; border-radius: 12px; border: 1px solid var(--stroke); background: rgba(255,255,255,0.05); color: white; width: 100%; resize: vertical; font-family: inherit;"></textarea>
-            <button type="submit" class="btn primary" style="padding: 14px; font-size: 1.05rem; width: 100%;">Send Message</button>
-            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <div class="contact-direct-card">
+              <span class="pill" style="width:fit-content;font-size:0.74rem;padding:4px 10px;">Verified Direct Contact</span>
+              <a href="mailto:office.lltd@gmail.com" class="contact-email notranslate">office.lltd@gmail.com</a>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;">
+                <a href="mailto:office.lltd@gmail.com" class="btn btn-primary btn-sm">Send an Email</a>
+                <button type="button" id="copy-email-btn" class="btn btn-sm">Copy Address</button>
+              </div>
+            </div>
           </div>
-        </form>
+
+          <div class="form-card">
+            <form id="autoseo-contact-form" class="form-fields">
+              <input id="c-name" class="form-input" type="text" placeholder="Your Name" required />
+              <input id="c-email" class="form-input" type="email" placeholder="Your Email" required />
+              <textarea id="c-msg" class="form-input" placeholder="How can we help you?" rows="5" required></textarea>
+              <button type="submit" class="btn btn-mint" style="width:100%;">Send Message →</button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer style="border-top: 1px solid var(--stroke); padding: 36px 0; text-align: center; color: var(--muted);">
-    <div class="container">
-      <p style="margin: 0;">&copy; 2026 AI Automation · <a href="/" class="notranslate" style="color: var(--brand); text-decoration: underline;">VibeVault</a>. All rights reserved.</p>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="https://vibevaultco.com/" aria-label="VibeVault Home">
+          <svg class="brand-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#141419" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+            <path d="M12 18H22L32 38L42 18H52L32 52L12 18Z" fill="#6366F1" />
+            <path d="M22 18H28L32 27L36 18H42L32 38L22 18Z" fill="#2DD4BF" />
+          </svg>
+          <span class="notranslate">VibeVault</span>
+        </a>
+        <p style="margin:0;color:var(--muted);">
+          &copy; 2026 AI Automation · <a href="https://vibevaultco.com/" class="notranslate" style="color:var(--mint);text-decoration:underline;">VibeVault</a>. All rights reserved.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://vibevaultco.com/">Main Vault</a>
+        <a href="https://vibevaultco.com/cadence/">Cadence</a>
+        <a href="https://vibevaultco.com/autoseo/">AutoSEO</a>
+        <a href="https://vibevaultco.com/seo-checker/">SEO Analyzer</a>
+      </div>
     </div>
   </footer>
 
   <script>
-    function bootAutoSEO() {
+    (function () {
+      /* Mobile navigation toggle */
+      const navToggle = document.getElementById("nav-toggle");
+      const mobileNav = document.getElementById("mobile-nav");
+      if (navToggle && mobileNav) {
+        navToggle.addEventListener("click", function () {
+          const isOpen = mobileNav.classList.toggle("is-open");
+          navToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+        mobileNav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileNav.classList.remove("is-open");
+            navToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      /* Scroll progress bar */
+      const progressBar = document.getElementById("vv-scroll-progress");
+      let ticking = false;
+      function updateProgress() {
+        const top = window.scrollY || document.documentElement.scrollTop || 0;
+        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        if (progressBar) {
+          progressBar.style.transform = "scaleX(" + Math.min(1, Math.max(0, top / max)).toFixed(4) + ")";
+        }
+        ticking = false;
+      }
+      window.addEventListener("scroll", function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateProgress);
+        }
+      }, { passive: true });
+      updateProgress();
+
+      /* Cursor-tracking spotlight glow on cards (desktop fine pointer only) */
+      const finePointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      if (finePointer) {
+        document.querySelectorAll(".panel, .feature").forEach(function (el) {
+          el.addEventListener("pointermove", function (e) {
+            const rect = el.getBoundingClientRect();
+            if (!rect.width || !rect.height) return;
+            const x = ((e.clientX - rect.left) / rect.width) * 100;
+            const y = ((e.clientY - rect.top) / rect.height) * 100;
+            el.style.setProperty("--mx", x.toFixed(1) + "%");
+            el.style.setProperty("--my", y.toFixed(1) + "%");
+            el.style.setProperty("--spot-opacity", "1");
+          });
+          el.addEventListener("pointerleave", function () {
+            el.style.setProperty("--spot-opacity", "0");
+          });
+        });
+      }
+
+      /* Copy direct email button */
+      const copyBtn = document.getElementById("copy-email-btn");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          const email = "office.lltd@gmail.com";
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(email).catch(function () {});
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = email;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch (err) {}
+            ta.remove();
+          }
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = "Copied ✓";
+          setTimeout(function () { copyBtn.textContent = orig; }, 1700);
+        });
+      }
+
+      /* Mailto contact form handler */
       const form = document.getElementById("autoseo-contact-form");
       const statusEl = document.getElementById("form-status");
       if (form) {
-        form.addEventListener("submit", (e) => {
+        form.addEventListener("submit", function (e) {
           e.preventDefault();
           const name = document.getElementById("c-name").value.trim();
           const email = document.getElementById("c-email").value.trim();
           const msg = document.getElementById("c-msg").value.trim();
-          const subject = encodeURIComponent(`AutoSEO Inquiry from ${name}`);
-          const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
-          window.location.href = `mailto:office.lltd@gmail.com?subject=${subject}&body=${body}`;
+          const subject = encodeURIComponent("AI Automation Inquiry from " + name);
+          const body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + msg);
+          window.location.href = "mailto:office.lltd@gmail.com?subject=" + subject + "&body=" + body;
           if (statusEl) {
-            statusEl.textContent = "Opened your email client—if nothing opened, email office.lltd@gmail.com directly.";
+            statusEl.textContent = "Opened your email client — if nothing opened, email office.lltd@gmail.com directly.";
           }
         });
       }
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", bootAutoSEO);
-    } else {
-      bootAutoSEO();
-    }
+    })();
   </script>
 
   <!-- Integrated GTranslate Dropdown inside Navbar -->
